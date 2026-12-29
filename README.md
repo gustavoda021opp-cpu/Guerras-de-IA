@@ -18,12 +18,6 @@ Jogo de plataforma e tiro 2D que roda direto no navegador, em um único arquivo 
 Outras teclas: H (HUD), T (tiro automático), M (som), B (música).
 Os menus são usados com mouse ou toque. No celular, há botões na tela.
 
-## Publicar no GitHub Pages
-
-1. Crie um repositório público e envie `index.html` e `README.md`.
-2. Vá em **Settings > Pages**.
-3. Em **Source**, escolha **Deploy from a branch**, branch `main`, pasta `/ (root)`, e salve.
-4. O jogo ficará em `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`.
 
 ## Aviso
 
